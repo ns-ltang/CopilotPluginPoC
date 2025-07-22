@@ -1,2 +1,1 @@
-# CopilotPluginPoC
-# CopilotPluginPoC
+# data-lineage-copilot-poc
